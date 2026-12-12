@@ -1,8 +1,8 @@
 # CINDERWAKE — 72 cards · 36 foes · 12 bosses · 15 floors · 48 relics · 24 events · 48 medals · 6 modes · 3 heroes
 
-![make.fun](https://make.fun/badge/ray5367/cinderwake-deckbuilder)
-![license](https://img.shields.io/badge/license-MIT-gold)
-![offline](https://img.shields.io/badge/offline-static%20files-ember)
+[![make.fun · best-roguelike-deckbuilder-game-20261212-1600](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+[![rank](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/ray5367/cinderwake-deckbuilder/rank.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+[![reward](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/ray5367/cinderwake-deckbuilder/reward.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
 
 A complete roguelike deckbuilder that runs offline in a desktop browser
 from static files. No build step, no library, no network request.
